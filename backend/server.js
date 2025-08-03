@@ -88,19 +88,19 @@ const make = require("./routes/make");
 const model = require("./routes/model");
 const year = require("./routes/year");
 const compatibility = require("./routes/compatibility");
-const CarModel = require("./routes/CarModel");
+
 const product = require("./routes/product");
 const cart = require("./routes/cart");
 const wishlist = require("./routes/wishlist");
 const support = require("./routes/support");
 const order = require("./routes/orderRoutes");
-const customization = require("./routes/customizationOptionRoutes");
+
 const package = require("./routes/packageRoutes");
 const sticker = require("./routes/stickerRoutes");
-const customizationsession = require("./routes/customizationSessionRoutes");
+
 const contact = require("./routes/Contact");
 const stripeRoutes = require("./routes/stripe");
-const usercustomization = require("./routes/userCustomizationRoutes");
+
 
 // Mount routers
 app.use("/api/v1/stripe/", express.raw({ type: "application/json" }), stripeRoutes);
@@ -112,18 +112,18 @@ app.use("/api/v1/make", make);
 app.use("/api/v1/model", model);
 app.use("/api/v1/year", year);
 app.use("/api/v1/compatibility", compatibility);
-app.use("/api/v1/carmodel", CarModel);
+
 app.use("/api/v1/product", product);
 app.use("/api/v1/cart", cart);
 app.use("/api/v1/wishlist", wishlist);
 app.use("/api/v1/support", support);
 app.use("/api/v1/order", order);
-app.use("/api/v1/customization-option", customization);
+
 app.use("/api/v1/package", package);
 app.use("/api/v1/sticker", sticker);
-app.use("/api/v1/customization-session", customizationsession);
+
 app.use("/api/v1/contact", contact);
-app.use("/api/v1/customization", usercustomization);
+
 
 // Error handling for CSRF token validation
 app.use((err, req, res, next) => {
